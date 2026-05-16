@@ -1,0 +1,1055 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+
+    /* Font Family */
+    --heading-font: "Manrope", sans-serif;
+
+    /* Colors */
+    --Primary-color: #000000;
+
+    /* Background Colors */
+    --light-blue: #F1F5F9;
+    --light-green: #F1F6F5;
+    --light-gray: #F8F8F8;
+    --light-orange: #EDDED5;
+    --light-yellow: #FFFAE7;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    padding: 0.1px;
+    overflow-x: hidden;
+}
+
+
+/* ---------------------------------------------------------------------------------------------------- */
+/* ===================== Some Predefines Styles by me Start ===================== */
+li {
+    list-style: none;
+}
+
+img {
+    width: 100%;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* ===================== Some Predefines Styles by me End ===================== */
+
+/* ---------------------------------------------------------------------------------------------------- */
+
+/* ===================== Container CSS Start ===================== */
+.container {
+    padding: 0.1px 100px;
+}
+
+/* ==================== Container CSS End ==================== */
+
+/* ---------------------------------------------------------------------------------------------------- */
+
+/* ================== Nav CSS Start ==================== */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+    height: 10vh;
+    border-bottom: 1px solid #f5f4f4;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 50%;
+    height: 100%;
+}
+
+.logo img {
+    width: 6vw;
+}
+
+.logo button {
+    background-color: var(--light-orange);
+    padding: 6px 8px;
+    font-size: 14px;
+    border-radius: 20px;
+    border: none;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.nav-lists {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    width: 50%;
+    height: 100%;
+}
+
+.nav-lists li {
+    cursor: pointer;
+    position: relative;
+}
+
+.nav-lists li:nth-of-type(-n+5):after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #000;
+    transition: all 0.3s ease;
+}
+
+.nav-lists li:hover:after {
+    width: 100%;
+}
+
+.nav-lists button {
+    padding: 11px 14px;
+    border: 1px solid #000;
+    border-radius: 30px;
+    background-color: transparent;
+    margin-left: 8px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    transition: all 0.2s ease-in-out;
+}
+
+.nav-lists button:hover {
+    background-color: #000;
+    color: white;
+}
+
+.nav-lists span {
+    background-color: var(--light-orange);
+    padding: 0 4px;
+    border-radius: 50%;
+}
+
+/* ================== Nav CSS End ==================== */
+
+/* ---------------------------------------------------------------------------- */
+
+/* ==================== Hero Section CSS Start ======================== */
+.hero-section {
+    height: 80%;
+}
+
+.hero-section h1 {
+    padding-top: 25vh;
+    font-size: 6.5vw;
+    font-family: var(--heading-font);
+    font-weight: 500;
+    line-height: 100px;
+}
+
+.hero-section p {
+    font-size: 1.5vw;
+    padding-top: 20px;
+    line-height: 43.2px;
+}
+
+.hero-section button {
+    padding: 18px 28px;
+    background-color: #000;
+    color: white;
+    margin-top: 32px;
+    border-radius: 40px;
+    border: none;
+    font-family: var(--heading-font);
+    font-size: 16px;
+}
+
+.hero-section button:hover {
+    filter: contrast(600);
+}
+
+/* ==================== Hero Section CSS End ======================== */
+
+/* ------------------------------------------------------------------------- */
+
+/* ===================== Brands Section CSS Start ========================= */
+.brands {
+    overflow-x: hidden;
+}
+
+.brands-box {
+    margin-top: 40px;
+    height: 20vh;
+    width: 100%;
+    white-space: nowrap;
+    overflow-y: hidden;
+    overflow-x: hidden;
+    /* display: flex; */
+}
+
+.box-1 {
+    width: 110%;
+    height: 100%;
+    transition: all 0.2s ease;
+    display: inline-block;
+    animation-name: move;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+.box-1 img {
+    vertical-align: middle;
+    width: fit-content;
+    margin: 50px 0px 50px 120px;
+}
+
+@keyframes move {
+    0% {
+        transform: translateX(0%);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+/* ===================== Brands Section CSS End ========================= */
+
+/* ------------------------------------------------------------------------------------- */
+
+/* ===================== Quality Section CSS ============================ */
+.quality-section .container {
+    height: 70vh;
+}
+
+.qualities {
+    height: 100%;
+    border-bottom: 1px solid #e7e3e4;
+}
+
+.qualities-box {
+    display: flex;
+    justify-content: space-between;
+    height: 80%;
+}
+
+.quality-1 {
+    width: 23%;
+    height: 90%;
+    background-color: #f5f4f4;
+    padding: 60px 50px 0;
+}
+
+.quality-1 h1 {
+    font-size: 1.8vw;
+    font-weight: lighter;
+}
+
+.quality-1 p {
+    color: #52525c;
+    margin: 16px 0;
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.quality-1 a {
+    text-decoration: underline;
+    margin-top: 16px;
+    color: #000;
+}
+
+.our-work {
+    padding: 68px 0 8px;
+    color: #52525c;
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 400;
+}
+
+/* ===================== Quality Section CSS End ============================ */
+
+/* -------------------------------------------------------------------------------------- */
+
+/* ===================== Work Section CSS Start ============================= */
+
+.work-heading {
+    height: 20vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.work-heading h1 {
+    font-size: 3.5vw;
+    font-weight: 400;
+}
+
+.work-heading button {
+    padding: 12px 24px;
+    border: 1px solid #000;
+    color: #000;
+    padding: 14px 24px;
+    border-radius: 30px;
+    font-size: 14px;
+    background-color: transparent;
+    font-family: 'Times New Roman', Times, serif;
+    transition: all 0.2s ease;
+}
+
+.work-heading button:hover {
+    color: #fff;
+    background-color: #000;
+}
+
+.upper-work,
+.lower-work {
+    display: flex;
+    justify-content: space-between;
+    height: 70vh;
+}
+
+.lower-work {
+    margin-top: 20px;
+}
+
+.work-1 {
+    width: 49%;
+    height: 100%;
+}
+
+.work-img {
+    height: 90%;
+    overflow: hidden;
+}
+
+.work-img img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    transition: 2s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.work-1:hover .work-img img {
+    height: 110%;
+    width: 110%;
+}
+
+.work-text {
+    height: 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.work-text h1 {
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 300;
+}
+
+.work-text button {
+    padding: 6px 12px;
+    border-radius: 30px;
+    border: 1px solid #000;
+    font-weight: 400;
+    background-color: transparent;
+    font-family: inherit;
+    transition: all 0.2s ease;
+}
+
+.work-text button:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+/* ===================== Work Section CSS End ============================= */
+
+/* --------------------------------------------------------------------------------- */
+
+/* ====================== Our Values CSS Start ============================ */
+.values-heading {
+    height: 20vh;
+    border-bottom: 1px solid #e7e3e4;
+}
+
+.values-heading h1 {
+    position: relative;
+    top: 76%;
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: lighter;
+    line-height: 24px;
+}
+
+.values-card-row-1,
+.values-card-row-2 {
+    height: 50vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 72px;
+}
+
+.values-card-row-2 {
+    margin-top: 40px;
+}
+
+.card-head,
+.card-1,
+.card-2,
+.card-3 {
+    width: 23%;
+    height: 100%;
+    background-color: var(--light-blue);
+    padding: 50px;
+}
+
+.card-head h2 {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.card-head h1 {
+    font-weight: 300;
+    font-size: 24px;
+    line-height: 32px;
+    padding-top: 36px;
+}
+
+.card-head button {
+    background-color: #000;
+    color: #fff;
+    padding: 15px 32px;
+    border-radius: 30px;
+    border: none;
+    margin-top: 108px;
+    font-size: 14px;
+    font-family: inherit;
+    line-height: 20px;
+}
+
+.card-head button i {
+    font-size: 18px;
+    margin-left: -4px;
+}
+
+.empty-card {
+    width: 23%;
+}
+
+.card-1,
+.card-2,
+.card-3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.values-card-row-1 .card-1 {
+    background-color: var(--light-green);
+}
+
+.values-card-row-1 .card-2 {
+    background-color: var(--light-gray);
+}
+
+.values-card-row-2 .card-1 {
+    background-color: var(--light-gray);
+}
+
+.values-card-row-2 .card-2 {
+    background-color: #F8EDE3;
+}
+
+.values-card-row-2 .card-3 {
+    background-color: var(--light-yellow);
+}
+
+.card-1 h1:nth-of-type(1),
+.card-2 h1:nth-of-type(1),
+.card-3 h1:nth-of-type(1) {
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 21px;
+}
+
+.card-1 h1:nth-of-type(2),
+.card-2 h1:nth-of-type(2),
+.card-3 h1:nth-of-type(2) {
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.values-card-row-2 .card-1 h1:nth-of-type(2),
+.values-card-row-2 .card-2 h1:nth-of-type(2) {
+    font-size: 24px;
+    line-height: 30px;
+}
+
+/* ====================== Our Values CSS End ============================ */
+
+/* ------------------------------------------------------------------------------- */
+
+/* ====================== Our Goal CSS Start ========================== */
+.our-goal .container {
+    width: 100%;
+    height: 100vh;
+    margin-top: 15vh;
+}
+
+.h1-box {
+    width: 100%;
+    height: 30%;
+}
+
+.our-goal-heading {
+    width: 100%;
+    height: 100%;
+    border-bottom: 1px solid #e7e3e4;
+}
+
+.our-goal-heading .h1-box h1 {
+    font-size: 3.2vw;
+    padding-left: 25%;
+    font-weight: 400;
+    line-height: 60px;
+}
+
+.goal-bottom-text-box {
+    display: flex;
+    width: 100%;
+    height: 50%;
+}
+
+.para-1,
+.para-2 {
+    width: calc(1 / 2 * 100%);
+    color: #52525c;
+}
+
+.para-1 p {
+    padding-left: 50%;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 28px;
+}
+
+.para-2 p {
+    padding-left: 20px;
+    font-size: 18px;
+    line-height: 28px;
+    padding-right: 50%;
+}
+
+.our-goal-heading>h1 {
+    margin-top: 116px;
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+/* ====================== Our Goal CSS End ========================== */
+
+/* --------------------------------------------------------------------------- */
+
+/* ====================== Our Team Experts Section CSS Start ====================== */
+.our-team-heading {
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.our-team-heading h1 {
+    font-size: 3.2vw;
+    font-weight: 300;
+}
+
+.our-team-heading button {
+    border: 1px solid #000;
+    border-radius: 30px;
+    padding: 15px 24px;
+    font-size: 14px;
+    column-rule: #000;
+    background-color: transparent;
+    transition: all 0.2s ease;
+}
+
+.our-team-heading button:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+.our-expert {
+    width: 100%;
+    height: 65vh;
+    display: flex;
+    justify-content: space-between;
+}
+
+.join-team {
+    background-color: var(--light-green);
+    padding-left: 60px;
+    padding-top: 60px;
+}
+
+.join-team,
+.expert-1 {
+    width: 23%;
+    height: 100%;
+}
+
+.join-team h2 {
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.join-team h1 {
+    font-size: 30px;
+    font-weight: 300;
+    margin-top: 20px;
+}
+
+.join-team p {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #9f9fa9;
+    line-height: 28px;
+}
+
+.join-team button {
+    background-color: #000;
+    border: none;
+    border-radius: 30px;
+    color: #fff;
+    font-size: 14px;
+    line-height: 20px;
+    margin-top: 80px;
+    padding: 16px 32px;
+    font-family: inherit;
+}
+
+.expert-img {
+    position: relative;
+    overflow: hidden;
+    height: 85%;
+    object-fit: cover;
+}
+
+.expert-img img {
+    height: 100%;
+    display: block;
+}
+
+.popup-icons {
+    display: flex;
+    gap: 10px;
+    position: absolute;
+    bottom: -10%;
+    right: 5%;
+    transition: all 1s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.popup-icons i {
+    background-color: #000;
+    color: #fff;
+    border-radius: 50%;
+    padding: 8px 8px;
+}
+
+.expert-img:hover .popup-icons {
+    bottom: 5%;
+}
+
+.expert-name {
+    height: 15%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.expert-name h1 {
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+
+.expert-name button {
+    border: 1px solid #000;
+    border-radius: 30px;
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 20px;
+    font-family: inherit;
+    background-color: transparent;
+    transition: all 0.2s ease;
+}
+
+.expert-name button:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+/* ====================== Our Team Experts Section CSS End ====================== */
+
+/* -------------------------------------------------------------------------------------- */
+
+/* ====================== Brands Feedback Section CSS Start ====================== */
+.brands-feedback {
+    width: 100%;
+    height: fit-content;
+    margin-top: 160px;
+}
+
+.brands-feedback .container {
+    height: 100%;
+}
+
+.feedback {
+    height: 50vh;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.brand-img {
+    width: 20%;
+    height: 100%;
+    border-bottom: 1px solid #e7e3e4;
+}
+
+.brand-img img {
+    height: 31px;
+    width: fit-content;
+}
+
+.feedback-text {
+    width: 50%;
+    height: 100%;
+    padding-right: 40px;
+    border-bottom: 1px solid #e7e3e4;
+}
+
+.feedback-text h1 {
+    font-size: 2vw;
+    font-weight: 300;
+    line-height: 57.6px;
+}
+
+.feedback-text p {
+    font-weight: 300;
+    margin-top: 40px;
+    line-height: 24px;
+}
+
+.feedback2 {
+    margin-top: 70px;
+}
+
+.feedback2 .brand-img, .feedback2 .feedback-text{
+    border-bottom: none;
+}
+
+/* ====================== Brands Feedback Section CSS End ====================== */
+
+/* --------------------------------------------------------------------------------- */
+
+/* ====================== Contact Section CSS Start ============================ */
+.contact-box {
+    height: 80vh;
+    width: 100%;
+    background-color: var(--light-green);
+    margin-top: 80px;
+    display: flex;
+}
+
+.left-font {
+    width: 30%;
+    height: 100%;
+    padding-top: 100px;
+    padding-left: 100px;
+}
+
+.left-font h1 {
+    font-weight: 400;
+    font-size: inherit;
+}
+
+.right-text {
+    width: 70%;
+    height: 100%;
+    padding-top: 100px;
+}
+
+.right-text h1 {
+    font-size: 4vw;
+    line-height: 80px;
+    font-weight: 300;
+}
+
+.right-text p {
+    font-size: 24px;
+    margin-top: 12px;
+}
+
+.right-text button {
+    background-color: #000;
+    color: #fff;
+    padding: 16px 32px;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    line-height: 20px;
+    margin-top: 52px;
+    font-family: inherit;
+}
+
+/* ====================== Contact Section CSS End ============================ */
+
+/* --------------------------------------------------------------------------------- */
+
+/* ====================== Blog Section CSS Start ============================= */
+.blog-section {
+    height: fit-content;
+    width: 100%;
+}
+
+.blog-heading {
+    width: 100%;
+    height: 10vh;
+    border-bottom: 1px solid #e7e3e4;
+    margin-top: 40px;
+}
+
+.blog-heading h1 {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 20px;
+    padding-top: 40px;
+}
+
+.blog-main-heading {
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.blog-main-heading h1 {
+    font-size: 3.2vw;
+    font-weight: 300;
+    font-family: inherit;
+}
+
+.blog-main-heading button {
+    background-color: transparent;
+    border: 1px solid #000;
+    color: #000;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 14px;
+    transition: all 0.2s ease;
+    font-family: inherit;
+    line-height: 20px;
+}
+
+.blog-main-heading button:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+.blog-cards {
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    justify-content: space-between;
+}
+
+.blog-1 {
+    width: 23%;
+    height: 100%;
+}
+
+.blog-img {
+    width: 100%;
+    height: 70%;
+    overflow: hidden;
+}
+
+.blog-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: 2s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.blog-img:hover img {
+    height: 110%;
+}
+
+.blog-card-text {
+    width: 100%;
+    height: 30%;
+}
+
+.blog-card-text h1 {
+    font-size: 20px;
+    font-weight: 300;
+    padding-top: 12px;
+    line-height: 28px;
+}
+
+.blog-card-text p {
+    font-weight: 300;
+    padding-top: 16px;
+    font-size: inherit;
+    line-height: 24px;
+}
+
+/* ====================== Blog Section CSS End ============================= */
+
+/* ------------------------------------------------------------------------------ */
+
+/* ===================== Footer Section CSS Start ========================= */
+.footer-links {
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #e7e3e4;
+}
+
+.logo-social {
+    width: 23%;
+    height: 90%;
+}
+
+.footer-logo {
+    width: 100%;
+    height: 15%;
+    padding-top: 16px;
+}
+
+.footer-logo img {
+    width: 84px;
+}
+
+.social-icons {
+    padding-top: 28px;
+}
+
+.social-icons i {
+    padding: 8px 10px;
+    color: #000;
+    background-color: aliceblue;
+    border-radius: 50%;
+}
+
+.footer-pages {
+    width: 23%;
+    height: 90%;
+}
+
+.footer-heading {
+    width: 100%;
+    height: 15%;
+    padding-top: 12px;
+    border-bottom: 1px solid #e7e3e4;
+    line-height: 24px;
+}
+
+.footer-heading h1 {
+    font-weight: 300;
+    font-size: 18px;
+    margin-top: 12px;
+}
+
+.footer-list {
+    width: 100%;
+    height: 85%;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 40px;
+    margin-top: 20px;
+}
+
+.footer-list li a{
+    position: relative;
+}
+
+.footer-list li a::after{
+    content: "";
+    position: absolute;
+    background-color: #000;
+    height: 2px;
+    width: 0%;
+    bottom: 0;
+    left: 0;
+    transition: 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.footer-list li a:hover::after{
+    width: 100%;
+}
+
+.footer-list button {
+    background-color: #000;
+    color: #fff;
+    padding: 18px 32px;
+    line-height: 20px;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    margin-top: 20px;
+    font-family: inherit;
+}
+
+.footer-bottom {
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    line-height: 24px;
+}
+
+.footer-bottom h1 {
+    color: #9f9fa9;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+}
+
+.footer-bottom h1 span{
+    color: #000;
+    text-decoration: underline;
+}
+
+.footer-bottom>div{
+    display: flex;
+    gap: 36px;
+}
+
+/* ===================== Footer Section CSS End ========================= */
